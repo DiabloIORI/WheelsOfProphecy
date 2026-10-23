@@ -37,7 +37,7 @@ IF
 		Global("DMWWGrove","GLOBAL",2)
 THEN
 	RESPONSE #100
-		DisplayString(Myself,~This head is silent.~) 
+		DisplayString(Myself,~这颗头颅寂然无声。~) 
 END
 
 IF
@@ -46,7 +46,7 @@ IF
 	Global("DMWWGrove","GLOBAL",0)
 THEN
 	RESPONSE #100
-		DisplayString(Myself,~Some enchantment seems to be keeping you from approaching the head. You cannot immediately discern its source, though you sense that it is somewhere close by.~)
+		DisplayString(Myself,~似乎有某种附魔之力在阻止你靠近那颗头颅。你一时无法辨明它的源头，但能感应到它就在近旁。~)
 END
 
 IF
@@ -55,6 +55,6 @@ IF
 	Global("DMWWGrove","GLOBAL",2)
 THEN
 	RESPONSE #100
-		DisplayString(Myself,~This head is silent.~) 
+		DisplayString(Myself,~这颗头颅寂然无声。~) 
 END
 
